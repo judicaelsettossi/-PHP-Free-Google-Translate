@@ -1,0 +1,164 @@
+# Laravel .gitignore - Configuration Recommandée pour mapofpi.ci
+
+# ========================================
+# Dépendances
+# ========================================
+/node_modules
+/vendor
+
+# ========================================
+# Environnement
+# ========================================
+.env
+.env.backup
+.env.production
+.env.local
+.env.*.php
+.env.php
+
+# ========================================
+# IDE et Éditeurs
+# ========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ========================================
+# Laravel - Fichiers Générés
+# ========================================
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs/*.log
+/storage/framework/cache/**
+/storage/framework/sessions/**
+/storage/framework/views/**
+/storage/framework/testing/**
+
+# ========================================
+# Compilation et Build
+# ========================================
+/public/build/
+/public/css/app.css
+/public/js/app.js
+/public/mix-manifest.json
+npm-debug.log
+yarn-error.log
+
+# ========================================
+# Tests
+# ========================================
+.phpunit.result.cache
+.phpunit.cache
+/coverage
+Homestead.json
+Homestead.yaml
+auth.json
+
+# ========================================
+# Sauvegardes et Archives (IMPORTANT!)
+# ========================================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.backup
+*.bak
+*.old
+*.old.php
+
+# Fichiers de sauvegarde spécifiques au serveur
+index.php.backup
+index.php.backups
+index.old.php
+*.blade.php_
+
+# ========================================
+# Logs et Erreurs
+# ========================================
+error_log
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+php_errors.log
+
+# ========================================
+# Fichiers Temporaires du Serveur
+# ========================================
+/demo
+/nouv
+/cd
+/zia*
+/ziv*
+/ziw*
+
+# Archives Laravel qui ne devraient pas être versionnées
+client-provider-platform.zip
+laravel-app.zip
+buildg.zip
+build.zip
+build.zipF
+
+# ========================================
+# Fichiers Système
+# ========================================
+.htaccess.backup
+.htpasswd
+
+# ========================================
+# Base de Données
+# ========================================
+*.sqlite
+*.sqlite-journal
+*.sql
+database.sqlite
+
+# ========================================
+# Documentation Générée
+# ========================================
+/docs/_build/
+
+# ========================================
+# Packages
+# ========================================
+*.dmg
+*.gz
+*.iso
+*.jar
+*.phar
+*.war
+*.ear
+
+# ========================================
+# Commentaires et Notes
+# ========================================
+
+# Fichiers à TOUJOURS versionner (ne pas ajouter au .gitignore):
+# - /app/**
+# - /config/**
+# - /database/migrations/**
+# - /database/seeders/**
+# - /public/index.php
+# - /resources/**
+# - /routes/**
+# - /tests/**
+# - composer.json
+# - composer.lock
+# - package.json
+# - package-lock.json (ou yarn.lock)
+# - .env.example
+# - README.md
+
+# Fichiers à versionner UNIQUEMENT en production (pas en développement):
+# - /public/build/** (assets compilés)
+# - /public/css/** (si compilés)
+# - /public/js/** (si compilés)
+
+# Pour versionner malgré le .gitignore, utiliser:
+# git add -f nom_du_fichier
